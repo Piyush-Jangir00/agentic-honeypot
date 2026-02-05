@@ -1,0 +1,25 @@
+Solution: Use ngrok public URL
+
+Make sure your FastAPI server is running:
+
+python -m uvicorn main:app --host 0.0.0.0 --port 8000
+
+
+Start ngrok on the same port:
+
+ngrok http 8000
+
+
+Copy the Forwarding HTTPS URL from ngrok, e.g.:
+
+https://abc123.ngrok-free.dev
+
+
+In the buildathon tester, enter:
+
+Honeypot API Endpoint URL: https://abc123.ngrok-free.dev/api/honeypot
+
+
+Use header:
+
+x-api-key: sk_test_123456789
